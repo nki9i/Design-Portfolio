@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nisha · Human-centered design portfolio</title>
+<meta name="description" content="Design and research portfolio: Virtual Twin (a gamified trust layer for digital twins, A/B tested with 202 users), OMNY Assist (an add-on to the NYC Reduced-Fare OMNY card), and class design exercises.">
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="styles.css"></head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="#top"><img src="logo.png" alt="">NISHA · DESIGN PORTFOLIO</a>
+<nav><a href="#virtual-twin">Virtual Twin</a><a href="#omny-assist">OMNY Assist</a><a href="#blanket">Class exercise</a><a href="#about">About</a></nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div class="eyebrow">Human-centered design · Product innovation</div>
+<h1>I start with <em>one person</em>, then design for the many.</h1>
+<p class="lead">Two projects from my coursework, one gamified and tested with 202 people, one built around a single rider on the New York subway, plus a short exercise on why people love the products they keep.</p>
+<div class="cards">
+<a class="pcard" href="#virtual-twin"><span class="tag">PRODUCT + EXPERIMENT</span><h3>Virtual Twin</h3><p>A gamified “mirror test” that makes people trust a digital twin before it speaks for them. <b>A/B test, n = 202.</b></p></a>
+<a class="pcard" href="#omny-assist"><span class="tag">SERVICE DESIGN · TEAM 10</span><h3>OMNY Assist</h3><p>Easier routes, gates that wait, and free companion rides on the Reduced-Fare OMNY card, for older riders.</p></a>
+<a class="pcard" href="#blanket"><span class="tag">CLASS EXERCISE</span><h3>The blanket I keep</h3><p>Sketching a product I love and naming exactly why it beats the alternatives.</p></a>
+</div></div>
+
+<section id="virtual-twin" class="dark"><div class="wrap">
+<div class="eyebrow">Project 1 · Product concept, prototype and A/B study</div>
+<h2>Virtual Twin: make people trust the digital twin that speaks for them</h2>
+<p class="lead">Digital twin platforms can model anyone and answer research questions on their behalf, but many users find the idea too dystopian. Virtual Twin is a gamified onboarding-and-validation feature that turns building your twin into a short, playful “mirror test”. Trust is earned, visibly, before the twin acts for you.</p>
+<div class="btns"><a class="btn" href="https://jazzy-souffle-2d0677.netlify.app/#demo">Try the live prototype</a><a class="btn ghost" href="https://github.com/nki9i/virtual-twin">View the code on GitHub</a></div>
+
+<h3>How the game works</h3>
+<ol class="steps" style="color:var(--ink)">
+<li><b>Build your twin.</b> Name it and choose gender, age and skin tone to get a personalised cartoon avatar.</li>
+<li><b>Take the mirror test.</b> Your twin answers the same questions alongside you.</li>
+<li><b>See how well it knows you.</b> You see where it matched you and where it missed.</li>
+<li><b>Fix misses in one tap.</b> Corrections are instant, and the twin levels up as it improves.</li>
+<li><b>It goes live only after it passes.</b> Your accuracy test is the gate, so the twin never acts for you before you trust it.</li></ol>
+
+<h3>The experiment</h3>
+<p>202 users were randomised to a gamified build or a plain build with identical questions. Pooled averages looked flat, but splitting by how often people use AI tools revealed an <b>interaction effect</b>: gamification helped heavy AI users and backfired for light AI users.</p>
+<div style="overflow-x:auto"><table style="color:var(--ink)">
+<tr><th>Outcome (1–7)</th><th>Heavy AI<br>Gamified</th><th>Heavy AI<br>Normal</th><th>Light AI<br>Gamified</th><th>Light AI<br>Normal</th></tr>
+<tr><td>Enjoyable</td><td class="n">5.07</td><td class="n">4.58</td><td class="n">3.48</td><td class="n">4.53</td></tr>
+<tr><td>Interested in developing</td><td class="n">4.84</td><td class="n">4.21</td><td class="n">2.70</td><td class="n">3.59</td></tr>
+<tr><td>Likely to share</td><td class="n">4.31</td><td class="n">3.95</td><td class="n">2.64</td><td class="n">3.41</td></tr>
+<tr><td>Perceived accuracy</td><td class="n">3.89</td><td class="n">3.96</td><td class="n">3.30</td><td class="n">3.82</td></tr>
+<tr><td>Anxiety</td><td class="n">4.40</td><td class="n">4.96</td><td class="n">4.78</td><td class="n">5.59</td></tr></table></div>
+<div class="grid3" style="margin-top:22px">
+<div class="box"><div class="stat">+0.85</div><p>Correlation between willingness to share and product love. Reducing the “dystopian” feeling is a direct growth lever.</p></div>
+<div class="box"><div class="stat">−0.31</div><p>Correlation between willingness to share and anxiety.</p></div>
+<div class="box"><div class="stat">202</div><p>Participants, randomised to gamified or plain onboarding with identical questions.</p></div></div>
+<h3>Design implication</h3>
+<p style="color:#ddd">Offer the game to people who are already comfortable with AI tools, and give lighter users a plain path to the same accuracy test. That is the design implication of the interaction effect.</p>
+<p class="note" style="color:#aaa">Built with vanilla HTML, CSS and JavaScript. The avatar is generated as inline SVG, and the prototype doubles as a survey-embeddable widget that writes engagement metrics to Qualtrics. Created for Foundations of Product Innovation.</p>
+</div></section>
+
+<section id="omny-assist"><div class="wrap">
+<div class="eyebrow">Project 2 · Service design · Team 10 (Levis, Nisha, Qi, Ella)</div>
+<h2>OMNY Assist: help older New Yorkers keep riding the subway, with the support they choose</h2>
+<p class="lead">A proposed add-on to the Reduced-Fare OMNY card with three parts that target specific steps of one rider’s trip. It does not solve everything. It makes these steps easier.</p>
+<div class="btns"><a class="btn" href="#oa-video">Watch the pitch video</a></div>
+
+<h3>Start with a person</h3>
+<div class="grid2"><div>
+<p><b>Maria, 67,</b> always rode the subway on her own. After a fall, stairs, crowds and the narrow gate feel risky, the wide side door only opens from the inside, and bringing her son Aaron costs another $3.00 each way. So she stays home.</p>
+<p class="note">Maria is based on an interview with a neighbour. All names are changed.</p>
+<div class="callout">Design question: How might we help older New Yorkers who feel less steady keep riding the subway, with the support they choose?</div></div>
+<figure><img class="shot" src="omny-4.jpg" alt="Journey map of Maria's trip in six steps, from riding alone to staying home" loading="lazy"><figcaption>Journey map: where the trip breaks down. Steps 3, 4–5 and 6 are what the design targets.</figcaption></figure></div>
+<div class="grid3" style="margin-top:22px">
+<div class="box"><div class="stat" style="color:var(--musd)">~30,500</div><p>ER visits a year from falls among older New Yorkers (NYC Health).</p></div>
+<div class="box"><div class="stat" style="color:var(--musd)">433,796</div><p>New Yorkers 60+ with self-care or mobility difficulties (NYC Aging, 2023).</p></div>
+<div class="box"><div class="stat" style="color:var(--musd)">~180,000</div><p>Access-A-Ride customers (MTA, Nov 2025). Many riders who fall between programs have no free companion option.</p></div></div>
+<p class="note">1 in 3 older adults falls each year and is about twice as likely to fall again (CDC). 250,000+ is a lower bound that assumes every Access-A-Ride customer is 60 or older.</p>
+
+<h3>The solution: three connected parts</h3>
+<div class="grid3">
+<div class="box"><span class="num">1</span><h4>Easier routes</h4><p>Compares effort, not just time: fewer stairs, escalators where possible, shorter transfers. She saves her usual route once.</p></div>
+<div class="box"><span class="num">2</span><h4>Gates that wait</h4><p>At stations with the new wide gates, her tap holds the gate open until she is through, so she does not need the side door.</p></div>
+<div class="box"><span class="num">3</span><h4>Companion rides</h4><p>A set number of free rides each month for one companion she picks. She taps, then a second tap lets him through free.</p></div></div>
+<div class="grid2" style="margin-top:22px">
+<figure><img class="shot" src="omny-8.jpg" alt="Gates that wait: today versus the proposed new gates" loading="lazy"><figcaption>Gates that wait: her tap holds the wide gate open until she is through.</figcaption></figure>
+<figure><img class="shot" src="omny-9.jpg" alt="Companion rides: she qualifies, chooses a companion, taps twice" loading="lazy"><figcaption>Companion rides: opt-in, one companion at a time, capped monthly.</figcaption></figure></div>
+
+<h3 id="oa-video">The pitch video (1:45)</h3>
+<video controls preload="metadata" poster="video-poster.jpg" style="width:100%;border-radius:14px;background:#000"><source src="omny-assist-video.mp4" type="video/mp4"></video>
+
+<h3>The same trip, today and with OMNY Assist</h3>
+<figure><img class="shot" src="omny-10.jpg" alt="Comparison table of the trip today and with OMNY Assist" loading="lazy"></figure>
+
+<h3>Why it is feasible</h3>
+<div class="grid2"><div>
+<ul><li><b>Tap twice already exists.</b> Access-A-Ride riders are told to tap their card twice for a Personal Care Attendant.</li>
+<li><b>Wide-aisle gates are coming.</b> The MTA plans them at about 150 stations, and holding a gate open longer is a software setting.</li>
+<li><b>Verification exists.</b> The Reduced-Fare application already asks for a physician’s certification.</li>
+<li><b>It may save money.</b> Paratransit trips cost much more than subway trips.</li></ul>
+<p class="note">Sources: MTA (wide-aisle gates, Access-A-Ride, Reduced-Fare program, paratransit policy brief, Oct 2026).</p></div>
+<figure><img class="shot" src="omny-11.jpg" alt="Feasibility slide: built on what the MTA already runs" loading="lazy"></figure></div>
+
+<h3>Stakeholder feedback on the earlier prototype</h3>
+<p>I showed each person the three features of my earlier prototype and asked how they felt about each one and why. Names are changed.</p>
+<div style="overflow-x:auto"><table>
+<tr><th>Who</th><th>Family alert</th><th>Long tap for help</th><th>Scan voice guide</th><th>Why</th></tr>
+<tr><td><b>Maria, 67</b><br><span class="note">Rider</span></td><td>Liked</td><td>No comment</td><td>Not keen</td><td>Likes having everything on one card and not having to text family. Pulling out a phone to scan is a hassle, but she accepts she will need some tech.</td></tr>
+<tr><td><b>Susanne</b><br><span class="note">Maria’s caregiver</span></td><td>No comment</td><td>Liked</td><td>No comment</td><td>Worried there are often no workers near the turnstile, so getting help with a long tap is a great idea.</td></tr>
+<tr><td><b>Kenny, 15</b><br><span class="note">Grandson, helps Maria travel</span></td><td>Not keen</td><td>No comment</td><td>Liked</td><td>Not that interested in MTA notifications, but liked the “Scan me” voice guide a lot.</td></tr></table></div>
+<div class="callout"><b>What changed.</b> The family alert and voice guide split opinion, while the support-at-the-gate need came through strongly. That pointed me toward the final design: help at the gate and on the route, and a companion she chooses.</div>
+<h3>Customer feedback from field observation</h3>
+<p>I watched four older riders use the trains with a caretaker. One rode solo with a cane. What they told me shaped the design:</p>
+<div class="grid2">
+<div class="box"><h4>Stairs and handrails</h4><p>Some stairs have no hand pole. The rider with a cane said she felt scared. So Easier routes ranks by staircases, and handrail details are a planned addition.</p></div>
+<div class="box"><h4>Elevator outages</h4><p>Elevators often go into maintenance, and riders were happy to see Easier routes. The feature compares staircases and transfers and keeps her usual route saved.</p></div>
+<div class="box"><h4>Companion rides</h4><p>Riders said it helps to keep the information across devices without handling it alone. One registered companion sees the ride balance on their own phone.</p></div>
+<div class="box"><h4>Optional band</h4><p>Riders liked the band because it adds personalisation, so it stays optional on top of the same card.</p></div></div>
+
+<h3>How the idea changed</h3>
+<p>My earlier prototype was a card that did more: a family alert, a long tap for help, and a QR voice guide. In class we cut the idea down to the hurdles of one rider, and the feedback pointed to a narrower, more feasible design.</p>
+<div class="grid2">
+<figure><img class="shot" src="prototype2-refined.jpg" alt="Earlier prototype: family alert, long tap for help, voice guide" loading="lazy"><figcaption>Earlier prototype: family alert, long tap for help, voice guide.</figcaption></figure>
+<div class="grid2" style="gap:14px">
+<figure><img class="shot" src="help-point-field.jpg" alt="Photo of a subway help point with Emergency and Information buttons" loading="lazy"><figcaption>Field photo: a help point today.</figcaption></figure>
+<figure><img class="shot" src="help-point-mockup.jpg" alt="Mockup of the same help point with a yellow Tap for Help label" loading="lazy"><figcaption>Mockup: a Tap for Help label.</figcaption></figure></div></div>
+<div class="callout"><b>Lessons.</b> Lead with a person, not features. Make claims narrow and accurate (“some older riders…”, not “older people can’t…”). Check “no new technology” claims, since a personalised printed card would need new printers while a generic card plus software does not. Add privacy answers for anything that tracks people.</div>
+<h3>Slides</h3>
+<div class="gal"><a href="omny-2.jpg"><img src="omny-2.jpg" alt="Slide: the problem" loading="lazy"></a><a href="omny-6.jpg"><img src="omny-6.jpg" alt="Slide: three connected parts" loading="lazy"></a><a href="omny-12.jpg"><img src="omny-12.jpg" alt="Slide: the pitch in five lines" loading="lazy"></a></div>
+</div></section>
+
+<section id="blanket"><div class="wrap">
+<div class="eyebrow">Class exercise · Product observation</div>
+<h2>The blanket I keep, and why</h2>
+<p class="lead">An early exercise in naming why a product works for one specific person, and what it competes with.</p>
+<div class="grid2"><figure><a href="blanket-sketch.jpg"><img class="shot" src="blanket-sketch.jpg" alt="Hand-drawn sketch of a multi-coloured blanket with tassels and handwritten notes" loading="lazy"></a><figcaption>My sketch and notes.</figcaption></figure>
+<div><h3 style="margin-top:0">What I noticed</h3>
+<span class="pill">Soft and warm</span><span class="pill">Perfectly weighted</span><span class="pill">Thick and comfortable</span><span class="pill">Reminds me of my grandmother</span><span class="pill">Texture and design of a saree</span><span class="pill">Multi-coloured with tassels</span>
+<p>I bought it because it caught my eye at a wool store. The pattern feels homely, and as someone who needs to be warm while sleeping no matter the temperature, it meets all my needs.</p>
+<h3>Versus the alternatives</h3>
+<p><b>Competing products:</b> a shawl and a comforter. The blanket is the blend of the two.</p>
+<ul><li>Not very thick or thin.</li><li>Not bulky like a comforter, so it is easy to store.</li><li>Light and breathable, so I do not have to layer or get irritated.</li></ul>
+<div class="callout">The takeaway I carry into every project: the best features come from a specific person’s specific need, and emotion (here, memory of a grandmother) is part of the need.</div></div></div>
+</div></section>
+
+<section id="about" class="dark"><div class="wrap">
+<div class="eyebrow">About</div><h2>Nisha</h2>
+<p class="lead">I study human-centered design, with an interest in how people come to trust AI and how services work for people who are easy to overlook. I like projects that start with an interview and end with a test.</p>
+<div class="btns"><a class="btn" href="https://github.com/nki9i">GitHub: nki9i</a><a class="btn ghost" href="https://github.com/nki9i/virtual-twin">Virtual Twin repo</a></div>
+</div></section></main>
+<footer><div class="wrap">© 2026 Nisha. OMNY is a trademark of the MTA; OMNY Assist is a student concept and is not affiliated with or endorsed by the MTA. Persona names in OMNY Assist are changed. Source: <a href="https://github.com/nki9i">github.com/nki9i</a>.</div></footer>
+</body></html>
